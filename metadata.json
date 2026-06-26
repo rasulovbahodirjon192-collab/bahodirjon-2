@@ -1,0 +1,6 @@
+{
+  "name": "IshTop",
+  "description": "Zamonaviy va qulay onlayn ish qidirish platformasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
